@@ -1,31 +1,51 @@
-Project: Google Translate GUI App (Python + Tkinter)
+# Desktop Language Translator
 
-This is a desktop translation tool built with Python using the Tkinter GUI framework and the Deep Translator library, which leverages Google Translate. The application provides an intuitive interface for users to translate text between over 100 languages.
+**Author:** Danish M
 
-Key Features:
+A Python desktop application for translating text between supported languages. The interface is built with Tkinter and uses the Deep Translator library to access Google Translate functionality.
 
-Auto Language Detection – Automatically detects the source language.
+## Features
+- Automatic source-language detection.
+- Selection of a target language from the supported language list.
+- Translation of user-entered text.
+- Copy translated output to the clipboard.
+- Clear input and output fields.
+- Basic validation and error messages.
 
-Support for 100+ Languages – Choose from a wide range of target languages.
+## Technology stack
+- Python 3
+- Tkinter and ttk
+- deep-translator
 
-Clipboard Integration – Copy translated text with one click.
+## Prerequisites
+- Python 3.9 or later
+- Internet connection
+- Access to the translation service used by the library
 
-User-Friendly Design – Clean, responsive, and easy-to-use interface.
+## Installation
 
-Error Handling – Provides user feedback for empty inputs or failed translations.
+~~~bash
+pip install deep-translator
+~~~
 
+## Run the application
 
-Tech Stack:
+~~~bash
+python Translator_app.py
+~~~
 
-Python 3.x
+## Usage
+1. Launch the application.
+2. Enter the source text.
+3. Keep source language set to automatic detection or select a language.
+4. Select the target language.
+5. Choose Translate to request a translation.
+6. Copy the translated text or clear the fields to start again.
 
-Tkinter (GUI)
+## Limitations
 
-Deep Translator (Google Translate API)
+Translation quality varies by language pair, context and service availability. Review translations before using them in legal, medical, academic or other high-impact settings. The application requires an internet connection for translation requests.
 
-Heres a video explaining it 
+## Author
 
-https://drive.google.com/file/d/1HfJE-Y9gyaRexByKp6bPTcbVIolGi8Aw/view?usp=drivesdk
-
-
-This project was developed as part of my learning journey at Pinnacle Labs, focused on combining real-world APIs with practical UI development.
+Danish M
